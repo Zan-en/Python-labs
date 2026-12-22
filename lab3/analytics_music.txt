@@ -1,0 +1,62 @@
+shape: (2568, 24)
+
+                           chart_appearances_count  best_chart_position  deezer_rank  duration_min  available_countries_count    bpm  gain_db  reach_score
+chart_appearances_count                      1.000               -0.262        0.239        -0.040                     -0.035 -0.022    0.047        0.990
+best_chart_position                         -0.262                1.000       -0.166         0.037                      0.022 -0.007   -0.006       -0.259
+deezer_rank                                  0.239               -0.166        1.000        -0.123                     -0.055 -0.015    0.258        0.233
+duration_min                                -0.040                0.037       -0.123         1.000                     -0.021  0.020   -0.092       -0.044
+available_countries_count                   -0.035                0.022       -0.055        -0.021                      1.000  0.015    0.012        0.096
+bpm                                         -0.022               -0.007       -0.015         0.020                      0.015  1.000   -0.050       -0.019
+gain_db                                      0.047               -0.006        0.258        -0.092                      0.012 -0.050    1.000        0.049
+reach_score                                  0.990               -0.259        0.233        -0.044                      0.096 -0.019    0.049        1.000
+
+                      count    mean  median
+primary_genre                              
+African Music           100  229.64   214.0
+Asian Music             100  220.96   210.0
+Blues                   100  208.26   209.0
+Brazilian Music         100  212.04   210.0
+Cumbia                  100  208.08   211.0
+Metal                   100  197.10   191.0
+Jazz                    100  213.39   211.0
+Salsa                   100  215.57   211.0
+Traditional Mexicano    100  232.31   211.0
+Kids                    100  234.25   209.0
+Christian                99  203.89   207.0
+Classical                99  232.87   209.0
+Folk                     99  223.22   211.0
+Indian Music             99  205.80   210.0
+Reggae                   98  205.46   207.0
+Reggaeton                97  219.40   211.0
+Country                  96  341.07   208.0
+Rap/Hip Hop              94  210.19   207.0
+Electro                  92  303.76   214.0
+Alternative              92  274.60   211.0
+Soul & Funk              92  233.22   214.0
+Films/Games              91  232.38   207.0
+R&B                      90  230.09   208.0
+Pop                      88  420.43   209.0
+Rock                     84  279.75   209.0
+Latin Music              84  244.13   207.0
+Dance                    73  255.07   207.0
+Other                     1  209.00   209.0
+
+popularity_tier       High (700k-899k)  Mega-Hit (Rank >=900k)  Moderate (500k-699k)  Niche (<500k)
+primary_genre                                                                                      
+African Music                   284.81                  230.90                223.95         210.78
+Asian Music                     222.24                  727.50                207.47         197.96
+Blues                           209.00                    0.00                202.80         208.86
+Brazilian Music                 204.88                  222.68                210.95         209.87
+Cumbia                          211.00                    0.00                226.20         206.01
+Jazz                            209.50                    0.00                234.00         212.19
+Kids                            263.00                    0.00                244.33         223.94
+Metal                           217.68                  225.40                204.14         129.41
+Salsa                           190.00                    0.00                218.75         214.80
+Traditional Mexicano            307.50                  414.00                236.36         215.71
+
+                    track_title  artist_name primary_genre  available_countries_count  reach_score
+All I Want for Christmas Is You Mariah Carey           Pop                        191         2292
+                   Patient Zero Taylor Swift           Pop                        207         2277
+                 Choosin' Texas Ella Langley       Country                        190         2090
+              Movin' To The Sun        HUGEL       Electro                        214         1926
+                 Last Christmas        Wham!           Pop                        191         1910
